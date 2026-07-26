@@ -33,15 +33,24 @@ android {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
     }
-    kotlinOptions {
-        jvmTarget = "11"
-    }
     buildFeatures {
         compose = true
     }
 }
 
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
+    }
+}
+
 dependencies {
+    // Modules
+    implementation(projects.core.extensions)
+    implementation(projects.core.ui)
+    implementation(projects.core.utils)
+
+    implementation(projects.data.repository)
 
     // Android Core
     implementation(libs.androidx.core.ktx)
