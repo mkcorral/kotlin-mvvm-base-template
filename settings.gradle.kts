@@ -19,10 +19,9 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Android(Base Template"
+rootProject.name = "AndroidBaseTemplate"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
-
-
 include(":core:ui")
 include(":feature:home")
 include(":core:utils")
@@ -30,3 +29,4 @@ include(":core:extensions")
 include(":data:repository")
 include(":data:database")
 include(":data:network")
+include(":build-logic")
