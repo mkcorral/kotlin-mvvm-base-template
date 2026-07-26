@@ -31,7 +31,7 @@ android {
         targetCompatibility = JavaVersion.VERSION_11
     }
     buildFeatures {
-        buildConfig = true // needed to expose BuildConfig.DEBUG for the logging interceptor
+        buildConfig = true
     }
 }
 
