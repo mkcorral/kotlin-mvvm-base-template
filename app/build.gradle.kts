@@ -50,8 +50,7 @@ dependencies {
     implementation(projects.core.extensions)
     implementation(projects.core.ui)
     implementation(projects.core.utils)
-
-    implementation(projects.data.repository)
+    implementation(projects.feature.home)
 
     // Android Core
     implementation(libs.androidx.core.ktx)
